@@ -1,0 +1,8 @@
+{
+  "name": "NexusImage",
+  "description": "A web application for detecting diseases in potato leaves by uploading an image. Features include analysis history, geolocation, and an advanced administrative dashboard.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
