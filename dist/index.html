@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NexusImage</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <style>
+      .leaflet-container {
+        height: 100%;
+        width: 100%;
+        z-index: 0;
+      }
+      /* Ensure map containers have size */
+      .map-wrapper {
+        position: relative;
+        height: 100%;
+        min-height: 400px;
+        width: 100%;
+      }
+      .marker-potato-selected .leaflet-marker-icon {
+        filter: drop-shadow(0 3px 6px rgba(0,0,0,0.4));
+        transform-origin: bottom;
+      }
+    </style>
+
+<link rel="stylesheet" href="/index.css">
+<script type="importmap">
+{
+  "imports": {
+    "recharts": "https://aistudiocdn.com/recharts@^3.4.1",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react-dom": "https://aistudiocdn.com/react-dom@^19.2.0",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.6",
+    "react-leaflet": "https://esm.sh/react-leaflet@5.0.0-rc.2?external=react,react-dom,leaflet",
+    "leaflet": "https://esm.sh/leaflet@1.9.4",
+    "framer-motion": "https://esm.sh/framer-motion@11.18.2?external=react,react-dom",
+    "lucide-react": "https://esm.sh/lucide-react@0.475.0?external=react,react-dom",
+    "clsx": "https://esm.sh/clsx@2.1.1",
+    "tailwind-merge": "https://esm.sh/tailwind-merge@2.6.0",
+    "@supabase/supabase-js": "https://esm.sh/@supabase/supabase-js@2.45.4"
+  }
+}
+</script>
+  <script type="module" crossorigin src="/assets/index-CYuuzoQG.js"></script>
+</head>
+<body class="bg-gray-50">
+    <div id="root"></div>
+</body>
+</html>
